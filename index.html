@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Mama ❤️</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <style>
 * {
     margin: 0;
@@ -13,20 +15,15 @@
 }
 
 body {
-    background: #080808;
-    color: #f8e7bd;
-    font-family: Georgia, serif;
+    background: #fff7fa;
+    color: #704957;
+    font-family: 'Poppins', sans-serif;
     text-align: center;
     overflow-x: hidden;
 }
 
-.gold {
-    color: #d8b56d;
-}
-
 section {
     padding: 75px 20px;
-    position: relative;
 }
 
 .hero {
@@ -35,499 +32,260 @@ section {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background:
-    radial-gradient(ellipse at center, #382817 0%, #100d09 48%, #050505 100%);
+    background: linear-gradient(135deg, #fff0f5, #ffffff, #ffe5ef);
+    position: relative;
 }
 
-.hero .small {
-    letter-spacing: 6px;
-    color: #d8b56d;
-    font-size: 13px;
-    margin-bottom: 25px;
+.flower {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+h1, h2 {
+    font-family: 'Dancing Script', cursive;
+    color: #d66b91;
 }
 
 h1 {
-    font-size: clamp(40px, 9vw, 76px);
-    color: #e6c782;
-    text-shadow: 0 0 25px #a47a32;
+    font-size: clamp(48px, 10vw, 76px);
+}
+
+h2 {
+    font-size: 42px;
     margin-bottom: 20px;
 }
 
 .hero p {
-    font-size: 19px;
-    color: #e8d9bd;
-    margin: 10px;
+    font-size: 15px;
+    margin-top: 15px;
+    max-width: 500px;
+    line-height: 1.9;
 }
 
 button {
-    background: linear-gradient(135deg, #f0d89c, #a87b37);
-    color: #17100a;
     border: none;
+    background: #e88bab;
+    color: white;
+    padding: 13px 27px;
     border-radius: 30px;
-    padding: 14px 27px;
     font-size: 15px;
     cursor: pointer;
-    margin: 12px;
-    font-weight: bold;
-    transition: .3s;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px #e88bab55;
 }
 
 button:hover {
-    transform: scale(1.06);
-    box-shadow: 0 0 20px #c69c53;
+    background: #d66b91;
 }
 
-h2 {
-    font-size: clamp(29px, 6vw, 43px);
-    color: #dfbd78;
-    margin-bottom: 25px;
-}
-
-.subtitle {
-    color: #c4b49b;
-    margin-bottom: 35px;
-}
-
-.letter {
-    max-width: 750px;
-    margin: auto;
-    padding: 35px;
-    background: linear-gradient(145deg, #1c1710, #100e0b);
-    border: 1px solid #a9874c;
-    border-radius: 15px;
-    line-height: 2;
-    font-size: 17px;
-    color: #eee0c5;
-    box-shadow: 0 0 35px #000;
-    text-align: left;
-}
-
-.letter h3 {
-    color: #dfbd78;
-    margin-bottom: 20px;
-    font-size: 25px;
+#surprise {
+    display: none;
+    margin-top: 25px;
+    font-size: 19px;
+    color: #c65c85;
 }
 
 .gallery {
+    background: white;
+}
+
+.photos {
+    max-width: 950px;
+    margin: 35px auto 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 18px;
-    max-width: 1050px;
-    margin: auto;
 }
 
-.gallery img {
+.photos img {
     width: 100%;
-    height: 300px;
+    height: 270px;
     object-fit: cover;
-    border-radius: 12px;
-    border: 1px solid #b18a4b;
-    transition: .4s;
-    cursor: pointer;
+    border-radius: 18px;
+    border: 5px solid #fff0f5;
+    box-shadow: 0 5px 15px #d88ba633;
 }
 
-.gallery img:hover {
-    transform: scale(1.035);
-    box-shadow: 0 0 25px #b58c4b;
+.cake-section {
+    background: #fff0f5;
 }
 
 .cake {
     font-size: 100px;
-    margin: 20px;
-    filter: drop-shadow(0 0 15px #d8a94f);
+    margin: 15px;
 }
 
-.candles {
-    font-size: 35px;
-    margin-bottom: -10px;
+.letter-section {
+    background: white;
 }
 
-#message {
-    color: #e9ce93;
+.letter {
+    max-width: 650px;
+    margin: auto;
+    background: #fff7fa;
+    padding: 35px 25px;
+    border-radius: 22px;
+    line-height: 2;
+    box-shadow: 0 5px 20px #d88ba622;
+    text-align: left;
+}
+
+.letter p {
+    margin-bottom: 15px;
+}
+
+.music {
+    background: #fff0f5;
+}
+
+audio {
     margin-top: 20px;
-    font-size: 19px;
-    min-height: 30px;
+    width: min(90%, 350px);
 }
 
-footer {
-    padding: 35px 15px;
-    border-top: 1px solid #6c542f;
-    color: #c9b58e;
+.final {
+    background: linear-gradient(135deg, #ffe5ef, #fff7fa);
+}
+
+.final p {
+    max-width: 550px;
+    margin: auto;
     line-height: 2;
 }
 
-#fireworks {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 10;
+footer {
+    padding: 25px;
+    background: white;
+    color: #d66b91;
+    font-size: 13px;
 }
 
-#photoViewer {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: #000e;
-    z-index: 20;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
+@media(max-width: 550px) {
+    .photos img {
+        height: 190px;
+    }
 
-#photoViewer img {
-    max-width: 95%;
-    max-height: 85vh;
-    border: 2px solid #d8b56d;
-    border-radius: 12px;
-}
+    section {
+        padding: 60px 17px;
+    }
 
-.close {
-    position: absolute;
-    top: 20px;
-    right: 25px;
-    color: white;
-    font-size: 35px;
-    cursor: pointer;
-}
-
-@media(max-width: 600px) {
-    section { padding: 55px 16px; }
-    .letter { padding: 23px; font-size: 16px; }
-    .gallery img { height: 260px; }
+    .letter {
+        padding: 25px 20px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<canvas id="fireworks"></canvas>
-
-<!-- HERO -->
 <section class="hero">
-    <div class="small">A SPECIAL DAY • A SPECIAL PERSON</div>
+    <div class="flower">🌸 🌷 🌸</div>
 
-    <h1>Happy Birthday<br>Mama ❤️</h1>
+    <h1>Happy Birthday Mama!</h1>
 
-    <p class="gold">To the most wonderful person in my life</p>
+    <p>
+        Today is all about YOU! Even though we're miles apart,
+        you're always close to my heart. ❤️
+    </p>
 
-    <p>Today is all about YOU ✨</p>
-
-    <button onclick="celebrate()">
-        Celebrate Your Birthday 🎉
+    <button onclick="showSurprise()">
+        Open Your Surprise 💗
     </button>
 
-    <button onclick="toggleMusic()" id="musicButton">
-        ♫ Play Birthday Instrumental
-    </button>
+    <div id="surprise">
+        🎉 You are the most special person in my world! 🎉
+    </div>
+
+    <div class="flower" style="margin-top:35px">
+        🌷 🤍 🌸
+    </div>
 </section>
 
-<!-- ORIGINAL LETTER -->
-<section>
-    <h2>A Letter From My Heart</h2>
-    <p class="subtitle">A few words that mean so much ❤️</p>
+<section class="gallery">
+    <h2>Our Beautiful Memories</h2>
+    <p>A little collection of moments I treasure forever. ❤️</p>
+
+    <div class="photos">
+        <img src="images/photo1.jpg" alt="Memory 1">
+        <img src="images/photo2.jpg" alt="Memory 2">
+        <img src="images/photo3.jpg" alt="Memory 3">
+        <img src="images/photo4.jpg" alt="Memory 4">
+        <img src="images/photo5.jpg" alt="Memory 5">
+        <img src="images/photo6.jpg" alt="Memory 6">
+    </div>
+</section>
+
+<section class="cake-section">
+    <h2>A Cake Just For You!</h2>
+    <div class="cake">🎂</div>
+    <p>Make a wish, Mama! You deserve all the happiness. 💕</p>
+</section>
+
+<section class="music">
+    <h2>A Little Birthday Music 🎶</h2>
+    <p>Some music to make your special day even sweeter.</p>
+
+    <audio controls loop>
+        <source src="birthday.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</section>
+
+<section class="letter-section">
+    <h2>A Letter For Mama 💌</h2>
 
     <div class="letter">
-        <h3>Dear Mama, ❤️</h3>
+        <p>Dear Mama,</p>
 
+        <p>
         Happy Birthday! ❤️
-
-        <br><br>
-
         I just want you to know how grateful I am to have you
         in my life. Thank you for your love, your care, your
         sacrifices and for always being there for me.
+        </p>
+
+        <p>
         I may not say it every day, but I appreciate everything
-        you do.
+        you do. I miss you so much, and I wish I could celebrate
+        this special day with you.
+        </p>
 
-        <br><br>
+        <p>
+        I pray that God blesses you with endless happiness,
+        good health and beautiful moments. You deserve all
+        the love in this world.
+        </p>
 
-        I miss you so much, and I wish I could celebrate this
-        special day with you. I pray that God blesses you with
-        endless happiness, good health and beautiful moments.
+        <p><strong>I LOVE YOU, MAMA! ❤️</strong></p>
 
-        <br><br>
-
-        You deserve all the love in this world.
-
-        <br><br>
-
-        <strong class="gold">I LOVE YOU, MAMA! ❤️</strong>
+        <p>With lots of love,<br>Your child ❤️</p>
     </div>
 </section>
 
-<!-- PHOTO GALLERY -->
-<section>
-    <h2>Beautiful Memories 📸</h2>
-    <p class="subtitle">Every picture tells a beautiful story.</p>
+<section class="final">
+    <div class="flower">🌸 🌷 🤍</div>
+    <h2>Forever My Favourite Person</h2>
 
-    <div class="gallery">
-        <img src="images/photo1.jpg" alt="Memory 1" onclick="viewPhoto(this)">
-        <img src="images/photo2.jpg" alt="Memory 2" onclick="viewPhoto(this)">
-        <img src="images/photo3.jpg" alt="Memory 3" onclick="viewPhoto(this)">
-        <img src="images/photo4.jpg" alt="Memory 4" onclick="viewPhoto(this)">
-        <img src="images/photo5.jpg" alt="Memory 5" onclick="viewPhoto(this)">
-        <img src="images/photo6.jpg" alt="Memory 6" onclick="viewPhoto(this)">
-    </div>
-</section>
-
-<!-- CAKE -->
-<section>
-    <h2>A Cake Just For You 🎂</h2>
-    <p class="subtitle">Make a wish, Mama!</p>
-
-    <div class="candles" id="candles">🕯️ 🕯️ 🕯️</div>
-    <div class="cake">🎂</div>
-
-    <button onclick="makeWish()">Make A Birthday Wish ✨</button>
-
-    <div id="message"></div>
-</section>
-
-<!-- FINAL MESSAGE -->
-<section class="hero" style="min-height:65vh;">
-    <h2>One Last Thing...</h2>
-
-    <p style="max-width:650px;line-height:2;color:#e8d9bd;">
-        No matter how far apart we are, you will always
-        have a special place in my heart.
-
-        <br><br>
-
-        May your life always be filled with love,
-        laughter and countless blessings.
+    <p>
+        No distance can change how much I love you.
+        Thank you for everything you've done for me.
+        I hope your life is always filled with happiness,
+        love and blessings.
     </p>
 
-    <h1 style="font-size:42px;margin-top:30px;">
-        Happy Birthday! ❤️
-    </h1>
-
-    <p class="gold">With endless love, always.</p>
-
-    <button onclick="celebrate()">More Fireworks! 🎆</button>
+    <h2 style="margin-top:25px">
+        Happy Birthday Once Again, Mama! ❤️
+    </h2>
 </section>
 
 <footer>
-    Made with ❤️ especially for Mama
-
-    <br>
-
-    A day to celebrate you. A lifetime to love you.
+    Made with endless love ❤️ Just for Mama.
 </footer>
 
-<!-- PHOTO VIEWER -->
-<div id="photoViewer" onclick="closePhoto()">
-    <span class="close">&times;</span>
-    <img id="largePhoto" src="" alt="Selected memory">
-</div>
-
 <script>
-
-// HAPPY BIRTHDAY INSTRUMENTAL
-// Synthesized using the public-domain birthday melody.
-
-let audioContext;
-let musicPlaying = false;
-let musicTimer;
-let musicIndex = 0;
-
-const melody = [
-    ['G4',1],['G4',1],['A4',2],['G4',2],['C5',2],['B4',3],
-    ['G4',1],['G4',1],['A4',2],['G4',2],['D5',2],['C5',3],
-    ['G4',1],['G4',1],['G5',2],['E5',2],['C5',2],['B4',2],['A4',3],
-    ['F5',1],['F5',1],['E5',2],['C5',2],['D5',2],['C5',4]
-];
-
-const frequencies = {
-    G4:392, A4:440, B4:493.88,
-    C5:523.25, D5:587.33, E5:659.25,
-    F5:698.46, G5:783.99
-};
-
-function playNote(note, duration) {
-    if (!audioContext) return;
-
-    const now = audioContext.currentTime;
-    const oscillator = audioContext.createOscillator();
-    const gain = audioContext.createGain();
-
-    oscillator.type = "sine";
-    oscillator.frequency.value = frequencies[note];
-
-    gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(0.12, now + 0.04);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-
-    oscillator.start(now);
-    oscillator.stop(now + duration + 0.05);
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
 }
-
-function playMelody() {
-    if (!musicPlaying) return;
-
-    const [note, beats] = melody[musicIndex];
-    const duration = beats * 0.32;
-
-    playNote(note, duration * 0.85);
-
-    musicIndex++;
-
-    if (musicIndex >= melody.length) musicIndex = 0;
-
-    musicTimer = setTimeout(playMelody, duration * 1000);
-}
-
-async function toggleMusic() {
-    const button = document.getElementById("musicButton");
-
-    if (!audioContext) {
-        audioContext = new (window.AudioContext || window.webkitAudioContext)();
-    }
-
-    if (audioContext.state === "suspended") {
-        await audioContext.resume();
-    }
-
-    if (musicPlaying) {
-        musicPlaying = false;
-        clearTimeout(musicTimer);
-        button.innerText = "♫ Play Birthday Instrumental";
-    } else {
-        musicPlaying = true;
-        button.innerText = "Ⅱ Pause Birthday Music";
-        playMelody();
-    }
-}
-
-// BIRTHDAY WISH
-function makeWish() {
-    document.getElementById("candles").innerText = "✨ 💨 ✨";
-
-    document.getElementById("message").innerText =
-        "May every beautiful wish of yours come true, Mama! ❤️";
-
-    celebrate();
-}
-
-// CONFETTI
-function confetti() {
-    const symbols = ["✨", "🎉", "💛", "🎊", "❤️"];
-
-    for (let i = 0; i < 65; i++) {
-        const item = document.createElement("div");
-
-        item.innerText = symbols[Math.floor(Math.random() * symbols.length)];
-
-        item.style.position = "fixed";
-        item.style.left = Math.random() * 100 + "vw";
-        item.style.top = "-30px";
-        item.style.fontSize = (15 + Math.random() * 20) + "px";
-        item.style.zIndex = "30";
-        item.style.pointerEvents = "none";
-
-        document.body.appendChild(item);
-
-        const duration = 2500 + Math.random() * 2500;
-
-        item.animate([
-            { transform: "translateY(0) rotate(0deg)", opacity: 1 },
-            { transform: `translateY(110vh) rotate(650deg)`, opacity: 0 }
-        ], {
-            duration: duration,
-            easing: "ease-in"
-        });
-
-        setTimeout(() => item.remove(), duration);
-    }
-}
-
-// FIREWORKS
-const canvas = document.getElementById("fireworks");
-const ctx = canvas.getContext("2d");
-
-let particles = [];
-
-function resizeCanvas() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-}
-
-resizeCanvas();
-window.addEventListener("resize", resizeCanvas);
-
-function burst(x, y) {
-    const colors = ["#ffd700", "#fff0b3", "#ff9f43", "#ffffff"];
-
-    for (let i = 0; i < 55; i++) {
-        const angle = Math.random() * Math.PI * 2;
-        const speed = 1.5 + Math.random() * 5;
-
-        particles.push({
-            x, y,
-            vx: Math.cos(angle) * speed,
-            vy: Math.sin(angle) * speed,
-            life: 1,
-            color: colors[Math.floor(Math.random() * colors.length)]
-        });
-    }
-}
-
-function animateFireworks() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    particles.forEach((p, index) => {
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += 0.025;
-        p.life -= 0.014;
-
-        ctx.globalAlpha = Math.max(0, p.life);
-        ctx.fillStyle = p.color;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, 2.2, 0, Math.PI * 2);
-        ctx.fill();
-
-        if (p.life <= 0) particles.splice(index, 1);
-    });
-
-    ctx.globalAlpha = 1;
-    requestAnimationFrame(animateFireworks);
-}
-
-animateFireworks();
-
-function celebrate() {
-    confetti();
-
-    for (let i = 0; i < 5; i++) {
-        setTimeout(() => {
-            burst(
-                Math.random() * canvas.width,
-                Math.random() * canvas.height * 0.65
-            );
-        }, i * 350);
-    }
-}
-
-// PHOTO VIEWER
-function viewPhoto(photo) {
-    document.getElementById("largePhoto").src = photo.src;
-    document.getElementById("photoViewer").style.display = "flex";
-}
-
-function closePhoto() {
-    document.getElementById("photoViewer").style.display = "none";
-}
-
-// First welcome celebration
-window.addEventListener("load", () => {
-    setTimeout(() => celebrate(), 700);
-});
-
 </script>
 
 </body>
